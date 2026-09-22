@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akon — Voice Music Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>🎙️ Akon</h1>
+    <p class="subtitle">
+      Voice-controlled music assistant, powered by Spotify Web Playback SDK
+    </p>
+
+    <button id="loginBtn" class="btn">Connect Spotify</button>
+
+    <div id="app" class="hidden">
+      <div class="status-card">
+        <div class="row">
+          <span class="label">Status</span>
+          <span id="listeningStatus" class="value">Idle</span>
+        </div>
+
+        <div class="row">
+          <span class="label">Last command</span>
+          <span id="lastCommand" class="value">—</span>
+        </div>
+
+        <div class="row">
+          <span class="label">Now playing</span>
+          <span id="nowPlaying" class="value">Nothing</span>
+        </div>
+
+        <div class="row">
+          <span class="label">Playback</span>
+          <span id="playbackStatus" class="value">Paused</span>
+        </div>
+      </div>
+
+      <button id="micBtn" class="btn primary">Start Listening</button>
+
+      <p class="hint">
+        Try saying:
+        <em>"Akon play Believer"</em>,
+        <em>"Akon pause"</em>,
+        <em>"Akon next"</em>,
+        <em>"Akon volume up"</em>
+      </p>
+    </div>
+  </div>
+
+  <!-- 🔥 Spotify SDK MUST load FIRST -->
+  <script src="https://sdk.scdn.co/spotify-player.js"></script>
+
+  <!-- 🔥 Your logic -->
+  <script src="spotify.js"></script>
+  <script src="voice.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
